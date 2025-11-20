@@ -1,0 +1,23 @@
+LoginAction ejecutado
+email=admin@portalempleo.com password=admin1234
+LoginAction ejecutado
+email=admin@portalempleo.com password=admin1234
+userRepo->findByEmail: {"id_user":1,"gmail":"admin@portalempleo.com","password":"$2y$10$d7X9ohOt2uNXq3r5hU38tem.wMkCOYecpjtcPLuG6yeWGBViN.Rcq","fecha_registro":"2025-11-14 22:18:25","activo":1,"id_rol":1}
+LoginAction ejecutado
+email=admin@portalempleo.com password=admin1234
+userRepo->findByEmail: {"id_user":1,"gmail":"admin@portalempleo.com","password":"$2y$10$d7X9ohOt2uNXq3r5hU38tem.wMkCOYecpjtcPLuG6yeWGBViN.Rcq","fecha_registro":"2025-11-14 22:18:25","activo":1,"id_rol":1}
+LoginAction ejecutado
+email=admin@portalempleo.com password=admin1234
+userRepo->findByEmail: {"id_user":1,"gmail":"admin@portalempleo.com","password":"$2y$10$d7X9ohOt2uNXq3r5hU38tem.wMkCOYecpjtcPLuG6yeWGBViN.Rcq","fecha_registro":"2025-11-14 22:18:25","activo":1,"id_rol":1}
+LoginAction ejecutado
+email=admin@portalempleo.com password=admin1234
+userRepo->findByEmail: {"id_user":1,"gmail":"admin@portalempleo.com","password":"$2y$10$d7X9ohOt2uNXq3r5hU38tem.wMkCOYecpjtcPLuG6yeWGBViN.Rcq","fecha_registro":"2025-11-14 22:18:25","activo":1,"id_rol":1}
+LoginAction ejecutado
+email=admin@portalempleo.com password=admin1234
+userRepo->findByEmail: {"id_user":1,"gmail":"admin@portalempleo.com","password":"$2y$10$d7X9ohOt2uNXq3r5hU38tem.wMkCOYecpjtcPLuG6yeWGBViN.Rcq","fecha_registro":"2025-11-14 22:18:25","activo":1,"id_rol":1}
+LoginAction ejecutado
+email=raul@gamil.com password=1234
+userRepo->findByEmail: {"id_user":3,"gmail":"raul@gamil.com","password":"$2y$10$XB\/siupTYv2nKg2PLB0yveqE0J6JQNfAIAHo9yNxbPalKT5.9MnU.","fecha_registro":"2025-11-15 11:01:18","activo":1,"id_rol":2}
+LoginAction ejecutado
+email=raul@gamil.com password=1234
+userRepo->findByEmail: {"id_user":3,"gmail":"raul@gamil.com","password":"$2y$10$XB\/siupTYv2nKg2PLB0yveqE0J6JQNfAIAHo9yNxbPalKT5.9MnU.","fecha_registro":"2025-11-15 11:01:18","activo":1,"id_rol":2}

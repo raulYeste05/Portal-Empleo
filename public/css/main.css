@@ -1,0 +1,2147 @@
+/* ============================================================
+   📚 ÍNDICE GENERAL — main.css
+   ------------------------------------------------------------
+   1. RESET + VARIABLES GLOBALES
+   ------------------------------------------------------------
+   2. ESTILOS GENERALES (tipografías, botones, inputs, helpers)
+   ------------------------------------------------------------
+   3. HOME (Página pública)
+   ------------------------------------------------------------
+   4. LOGIN
+   ------------------------------------------------------------
+   5. REGISTRO DE USUARIO
+   ------------------------------------------------------------
+   6. PANEL ADMIN
+   ------------------------------------------------------------
+   7. ADMIN — LISTADO DE ALUMNOS
+   ------------------------------------------------------------
+   8. ADMIN — LISTADO DE EMPRESAS
+   ------------------------------------------------------------
+   9. ADMIN — EDITAR / NUEVA EMPRESA
+   ------------------------------------------------------------
+   10. PANEL ALUMNO
+   ------------------------------------------------------------
+   11. PERFIL ALUMNO
+   ------------------------------------------------------------
+   12. OFERTAS ALUMNO
+   ------------------------------------------------------------
+   13. PANEL EMPRESA
+   ------------------------------------------------------------
+   14. PERFIL EMPRESA
+   ------------------------------------------------------------
+   15. OFERTAS EMPRESA 
+   ------------------------------------------------------------
+   16. EDITAR OFERTA
+   ------------------------------------------------------------
+   17. NUEVA OFERTA
+   ------------------------------------------------------------
+   18. VER INTERESADOS (EMPRESA)
+   ------------------------------------------------------------
+
+============================================================ */
+
+
+/* ===========================================
+   1. RESET BÁSICO
+=========================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--gray-light);
+    color: var(--text);
+    line-height: 1.4;
+}
+
+/* ===========================================
+   2. ESTILOS GENERALES
+=========================================== */
+
+:root {
+
+    /* ===== Colores Home/Public ===== */
+    --home-bg: #f5f6f3;
+    --home-header-bg: rgb(250, 245, 236);
+    --home-link-hover: #3c61d9;
+    --home-text: #333;
+
+    /* ===== Colores Panel Admin ===== */
+    --admin-primary: #e8c486;
+    --admin-secondary: #d7b070;
+    --admin-dark: #c89c4e;
+    --admin-text: #1b1b1b;
+
+    /* ===== Colores Alumno/Empresa (Azules) ===== */
+    --blue-primary: #3c61d9;
+    --blue-dark: #283f9b;
+    --blue-light: #eef3ff;
+
+    /* ===== Comunes ===== */
+    --white: #ffffff;
+    --gray-light: #f3f4f9;
+    --gray: #ddd;
+    --error: #dc3545;
+    --success: #28a745;
+
+    /* ===== Sombras / Bordes ===== */
+    --shadow-main: 0 4px 10px rgba(0,0,0,0.1);
+    --radius: 8px;
+}
+
+/* ===========================================
+   3. ESTILOS PAGINA PRINCIPAL (HOME)
+      — Header, Nav, Secciones, Footer
+=========================================== */
+
+
+/* ===== HEADER ===== */
+
+.home-header {
+  background-color: var(--home-header-bg);
+  padding: 15px 30px;
+  box-shadow: var(--shadow-main);
+}
+
+/* ===== NAV ENLACES ===== */
+
+.home .nav-enlaces {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    padding: 10px;
+}
+
+.home .nav-enlaces a {
+    text-decoration: none;
+    color: #110f0f;
+    padding: 10px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.home .nav-enlaces a:hover {
+    background-color: var(--home-link-hover);
+    color: white;
+}
+
+/* Botón login */
+
+.home .btn-login {
+    background-color: var(--home-link-hover);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* ===== TÍTULOS Y PÁRRAFOS PRINCIPALES ===== */
+
+.home .titulo-principal {
+    color: var(--home-text);
+    font-size: 35px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.home .parrafo {
+    max-width: 500px;
+    margin: 0 auto;
+    font-size: 1.2em;
+    color: #4d3939;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* ===== SECCIÓN CONTACTO ===== */
+
+.home .contacto {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 90px;
+    gap: 20px;
+}
+
+.home .contacto .columna {
+    flex: 1;
+    max-width: 50%;
+    background-color: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+.home .btn-contacta {
+    display: inline-block;
+    background-color: var(--home-link-hover);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* ===== ASIDE EMPRESAS ===== */
+
+.home .participa {
+    padding: 60px 80px;
+    background-color: var(--home-bg);
+}
+
+.home .empresas {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.home .empresa {
+    flex: 1;
+    max-width: 30%;
+    background-color: white;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.home .empresa img {
+    width: 100%;
+    max-width: 180px;
+}
+
+.home .empresa h6 {
+    font-size: 20px;
+    color: var(--home-text);
+    margin-bottom: 10px;
+}
+
+/* ===== FOOTER HOME ===== */
+
+.home .footer {
+    background-color: var(--home-header-bg);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home .footer .logo-footer img {
+    height: 30px;
+    width: 80px;
+}
+
+.home .copyright {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Logos*/
+.logo img {
+    height: 70px;
+    width: auto;  /* mantiene proporción */
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .logo img {
+        height: 55px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+    .logo img {
+        height: 45px;
+        margin: 0 auto;
+        display: block;
+    }
+}
+
+/* ============================
+   MENU RESPONSIVE-MÓVILES
+============================ */
+
+/* botón hamburguesa — oculto en PC */
+.menu-toggle,
+.close {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    /* menú cerrado por defecto */
+    .nav-enlaces {
+        display: none !important;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    /* botón hamburguesa visible */
+    .menu-toggle {
+        display: block !important;
+    }
+
+
+    /* cuando se abre el menú */
+    #menu:target .nav-enlaces {
+        display: flex !important;
+    }
+
+    #menu:target .close {
+        display: block !important;
+        color: red;
+        text-align: center;
+        margin-top: 10px;
+    }
+}
+
+
+
+/* ============================================
+   4-LOGIN 
+============================================ */
+
+.mensaje-exito {
+    color: var(--success);
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+.login-container {
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+.login-container h1 {
+    text-align: center;
+    color: var(--home-text);
+    margin-bottom: 20px;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-container label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.login-container input {
+    padding: 10px;
+    border: 1px solid var(--gray);
+    border-radius: 6px;
+    width: 100%;
+    font-size: 15px;
+}
+
+.login-container button {
+    margin-top: 10px;
+    background-color: var(--blue-primary);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background-color: var(--blue-dark);
+}
+
+.login-container p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.login-container a {
+    color: var(--blue-primary);
+    font-weight: bold;
+}
+
+/* ERROR */
+.error-login {
+    text-align: center;
+    color: var(--error);
+    margin-bottom: 10px;
+}
+
+/* ============================================
+   5-REGISTRO 
+============================================ */
+
+.registro-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px 35px;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+.registro-container h1 {
+    text-align: center;
+    color: var(--home-text);
+    margin-bottom: 25px;
+}
+
+.registro-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Inputs y selects */
+.registro-container input,
+.registro-container select {
+    padding: 10px;
+    border: 1px solid var(--gray);
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+.registro-container select {
+    background-color: white;
+}
+
+/* Titulos de bloques */
+.registro-container h3 {
+    margin-top: 25px;
+    color: var(--blue-dark);
+    border-left: 4px solid var(--blue-primary);
+    padding-left: 10px;
+}
+
+/* Botón principal */
+.registro-container button[type="submit"] {
+    background-color: var(--blue-primary);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.registro-container button[type="submit"]:hover {
+    background-color: var(--blue-dark);
+}
+
+/* Botón de la cámara */
+#abrirCamara,
+#capturar {
+    background-color: var(--admin-primary);
+    border: none;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#abrirCamara:hover {
+    background-color: var(--admin-dark);
+    color: white;
+}
+
+/* Errores */
+.registro-container .error {
+    color: var(--error);
+    font-size: 14px;
+}
+
+/* Campos extra que se ocultan */
+.campo-extra {
+    display: none;
+}
+
+/* Mostrar cuando JS los activa */
+.campo-extra.show {
+    display: block;
+}
+
+/* Enlaces inferiores */
+.registro-container p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.registro-container a {
+    color: var(--blue-primary);
+    font-weight: bold;
+}
+
+/* ===============  Modal cámara  ================= */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+    width: 420px;
+    text-align: center;
+}
+
+.modal-content video {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.modal-content #cerrar {
+    float: right;
+    font-size: 22px;
+    cursor: pointer;
+    color: var(--error);
+}
+
+/* ============================================
+   6-ESTILOS PANEL ADMIN
+============================================ */
+
+body.admin {
+    background: var(--gray-light);
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== HEADER ADMIN ===== */
+
+.header-admin {
+    background: var(--admin-primary); /* amarillo corporativo */
+    padding: 20px 40px;
+    box-shadow: var(--shadow-main);
+}
+
+.header-admin-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--admin-text);
+}
+
+.logo-admin-img {
+    height: 80px;
+}
+
+/* ===== NAV ADMIN ===== */
+
+.menu-admin-global {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 10px 0;
+    background: var(--admin-secondary);
+    border-radius: var(--radius);
+}
+
+.menu-admin-global a {
+    text-decoration: none;
+    color: #1b1b1b;
+    font-weight: 500;
+    padding: 10px 18px;
+    border-radius: var(--radius);
+    transition: .2s;
+}
+
+.menu-admin-global a:hover {
+    background: var(--admin-dark);
+    color: white;
+}
+
+.logout {
+    color: #7a0000 !important;
+}
+
+.logout:hover {
+    background: #a32a2a !important;
+    color: white !important;
+}
+
+/* ===== CONTENIDO ADMIN ===== */
+
+.main-admin {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.main-admin h1 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.panel-opciones {
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+    justify-content: center;
+}
+
+.card-admin {
+    background: white;
+    padding: 25px;
+    width: 270px;
+    border-radius: var(--radius);
+    text-align: center;
+    box-shadow: var(--shadow-main);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.card-admin:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.card-admin h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--admin-text);
+}
+
+.card-admin p {
+    color: #505050;
+    font-size: 14px;
+}
+
+/* ===== FOOTER ADMIN ===== */
+
+.footer-admin {
+    margin-top: 50px;
+    background: var(--admin-secondary);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-admin img {
+    height: 60px;
+}
+
+.footer-admin p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+    .panel-opciones {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-admin-global {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* ============================================
+   7-TABLAS PROFESIONALES (Panel Admin)
+============================================ */
+
+.titulo-admin {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 28px;
+    color: #333;
+}
+
+.tabla-contenedor {
+    background: white;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+    margin-top: 25px;
+}
+
+/* === FILA SUPERIOR (Cargar / Nuevo) === */
+
+.fila-superior {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.btn-cargar,
+.btn-nuevo {
+    padding: 10px 20px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: var(--radius);
+    transition: .2s;
+}
+
+.btn-cargar {
+    background: #4c7deb;
+    color: white;
+}
+
+.btn-nuevo {
+    background: #28a745;
+    color: white;
+}
+
+.btn-cargar:hover {
+    background: #375bb5;
+}
+
+.btn-nuevo:hover {
+    background: #1d7c34;
+}
+
+/* === FILTROS === */
+
+.fila-filtros {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    gap: 20px;
+}
+
+.fila-filtros label {
+    font-weight: 600;
+}
+
+.fila-filtros select,
+.fila-filtros input[type="text"],
+.fila-filtros input[type="file"] {
+    padding: 8px;
+    border-radius: var(--radius);
+    border: 1px solid var(--gray);
+    width: 180px;
+}
+
+/* === TABLA === */
+
+#tablaAlumnos {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tablaAlumnos thead {
+    background: #f0f0f0;
+}
+
+#tablaAlumnos th {
+    padding: 12px;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #ccc;
+}
+
+#tablaAlumnos td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Hover profesional */
+
+#tablaAlumnos tbody tr:hover {
+    background: #f7f7f7;
+}
+
+/* Links del CV */
+
+.link-archivo {
+    color: #3c61d9;
+    font-weight: 600;
+}
+
+.link-archivo:hover {
+    text-decoration: underline;
+}
+
+/* === BOTONES DE ACCIÓN (editar/eliminar) === */
+
+.btn-editar {
+    background: #3c61d9;
+    color: white;
+    padding: 6px 12px;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.btn-editar:hover {
+    background: #2d4bab;
+}
+
+.btn-eliminar {
+    background: #d9534f;
+    color: white;
+    padding: 6px 12px;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.btn-eliminar:hover {
+    background: #b7322f;
+}
+
+/* === MODAL GRANDE (Carga masiva) === */
+
+.modal-large {
+    max-width: 90%;
+    overflow: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .fila-filtros {
+        flex-direction: column;
+    }
+}
+
+/* MODALES ADMIN
+
+/* === FONDO OSCURO === */
+.modal {
+    display: none;                 /* Oculto por defecto */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);  /* Fondo difuminado */
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Mostrar modal desde JS (añadido por tu script) */
+.modal.show {
+    display: flex !important;
+}
+
+/* === CONTENIDO DEL MODAL === */
+.modal-contenido,
+.modal-content {
+    background: white;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+    width: 100%;
+    max-width: 550px;
+    position: relative;
+}
+
+/* === CERRAR (X) === */
+.cerrar {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #555;
+}
+
+.cerrar:hover {
+    color: #000;
+}
+
+/* === TÍTULOS === */
+.modal h2,
+.modal h3 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* === INPUTS DENTRO DE MODAL === */
+.modal input,
+.modal select {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 8px;
+    border-radius: var(--radius);
+    border: 1px solid var(--gray);
+    font-size: 14px;
+}
+
+/* === BOTONES === */
+.modal button {
+    padding: 10px 18px;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#btnGuardarNuevo,
+#btnGuardar {
+    background: #3c61d9;
+    color: white;
+}
+
+#btnGuardarNuevo:hover,
+#btnGuardar:hover {
+    background: #2d4bab;
+}
+
+.btn-eliminar {
+    background: #d9534f !important;
+    color: white;
+}
+
+.btn-eliminar:hover {
+    background: #b7322f !important;
+}
+
+.btn-editar {
+    background: #5a9eef !important;
+    color: white;
+}
+
+.btn-editar:hover {
+    background: #3c7cd9 !important;
+}
+
+/* === MODAL DE CARGA MASIVA === */
+.modal-large {
+    max-width: 90% !important;
+    overflow: auto;
+}
+
+#tablaPreview {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tablaPreview th,
+#tablaPreview td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+#tablaPreview thead {
+    background: #f0f0f0;
+}
+
+/* === MODAL DE FOTO === */
+.modal video {
+    border-radius: var(--radius);
+    width: 100%;
+    max-width: 400px;
+}
+
+.modal button#capturar,
+.modal button#capturarNuevo {
+    margin-top: 10px;
+    background: #3c61d9;
+    color: white;
+}
+
+.modal button#capturar:hover,
+.modal button#capturarNuevo:hover {
+    background: #2d4bab;
+}
+
+.modal-contenido,
+.modal-content {
+    max-height: 80vh;         
+    overflow-y: auto;          
+    overflow-x: hidden;        
+}
+
+/* Evita que el fondo se mueva mientras el modal hace scroll */
+.modal {
+    overflow: hidden;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 600px) {
+
+    .modal-contenido,
+    .modal-content {
+        max-width: 95% !important;
+        padding: 15px;
+    }
+
+    .cerrar {
+        font-size: 26px;
+    }
+}
+
+/* ============================================
+   8. LISTA DE EMPRESAS
+============================================ */
+
+/* === FILTROS === */
+.filtros-empresa {
+    margin: 20px 0;
+    padding: 15px;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+.grupo-filtro {
+    margin-bottom: 12px;
+}
+
+.filtros-empresa input,
+.filtros-empresa select {
+    padding: 8px;
+    border-radius: var(--radius);
+    border: 1px solid var(--gray);
+    min-width: 200px;
+}
+
+.btn-buscar {
+    background: #3c61d9;
+    color: white;
+    border-radius: var(--radius);
+    padding: 8px 14px;
+}
+
+.btn-reset {
+    background: #ccc;
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    color: black;
+    text-decoration: none;
+}
+
+/* === TABLA === */
+.tabla-admin {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-admin thead {
+    background: #f0f0f0;
+}
+
+.tabla-admin th,
+.tabla-admin td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-admin tr:hover {
+    background: #fafafa;
+}
+
+/* === LOGO EMPRESA === */
+.logo-tabla {
+    max-height: 60px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 4px;
+    background: white;
+}
+
+/* === BOTONES === */
+.acciones-tabla a {
+    margin-right: 8px;
+}
+
+.btn-editar,
+.btn-eliminar {
+    padding: 6px 12px;
+    border-radius: var(--radius);
+    color: white;
+    text-decoration: none;
+}
+
+.btn-editar {
+    background: #3c61d9;
+}
+
+.btn-eliminar {
+    background: #d9534f;
+}
+
+/* === PAGINACIÓN === */
+.paginacion {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.pag-link {
+    padding: 8px 12px;
+    background: white;
+    margin: 0 4px;
+    border-radius: 4px;
+    box-shadow: var(--shadow-main);
+}
+
+.pag-actual {
+    padding: 8px 12px;
+    background: #3c61d9;
+    color: white;
+    font-weight: bold;
+    margin: 0 4px;
+    border-radius: 4px;
+}
+
+/* ============================================
+   9. FORMULARIOS ADMIN (Editar Empresa)
+============================================ */
+
+.form-admin {
+    background: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+    max-width: 700px;
+}
+
+.form-admin label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+    color: var(--admin-text);
+}
+
+.form-admin input,
+.form-admin select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid var(--gray);
+    border-radius: var(--radius);
+    font-size: 15px;
+}
+
+.btn-guardar-admin {
+    margin-top: 25px;
+    background: var(--blue-primary);
+    color: white;
+    padding: 12px 20px;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-guardar-admin:hover {
+    background: var(--blue-dark);
+}
+
+
+/*FORMULARIO NUEVA EMPRESA (Admin)*/
+
+
+.btn-volver-admin {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 18px;
+    background: var(--admin-secondary);
+    color: var(--admin-text);
+    text-decoration: none;
+    border-radius: var(--radius);
+    font-weight: bold;
+}
+
+.btn-volver-admin:hover {
+    background: var(--admin-dark);
+    color: white;
+}
+
+.volver-admin {
+    margin-top: 10px;
+}
+
+/* ======================================================
+   10- ÁREA DEL ALUMNO 
+====================================================== */
+
+body.alumno {
+    background: var(--gray-light);
+}
+
+/* NAV SUPERIOR */
+.menu-alumno {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    background-color: var(--blue-primary);
+    padding: 15px 0;
+    box-shadow: var(--shadow-main);
+}
+
+.menu-alumno .item-menu {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: 0.3s ease;
+}
+
+.menu-alumno .item-menu:hover {
+    color: #ffd43b;
+    transform: scale(1.05);
+}
+
+/* Foto dentro del menú */
+.foto-perfil {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid white;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+.cerrar-sesion {
+    color: #ffb3b3;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cerrar-sesion:hover {
+    color: #ff4d4d;
+}
+
+/* CONTENIDO CENTRAL */
+.contenido-alumno {
+    max-width: 1100px;
+    margin: 40px auto;
+    background: white;
+    padding: 35px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+/* FOOTER */
+.footer-alumno {
+    background: var(--blue-primary);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* PANEL DE BIENVENIDA DEL ALUMNO */
+
+.panel-alumno-bienvenida {
+    text-align: center;
+    padding: 40px 30px;
+}
+
+.titulo-bienvenida {
+    font-size: 2rem;
+    color: var(--blue-dark);
+    margin-bottom: 15px;
+}
+
+.texto-bienvenida {
+    font-size: 1.2rem;
+    color: var(--text);
+    margin-bottom: 30px;
+}
+
+.opciones-panel-alumno {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.btn-panel-alumno {
+    background-color: var(--blue-primary);
+    color: white;
+    padding: 12px 20px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-panel-alumno:hover {
+    background-color: var(--blue-dark);
+    transform: translateY(-2px);
+}
+
+/* ======================================================
+   11-PERFIL DEL ALUMNO
+====================================================== */
+
+.perfil-alumno-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.perfil-card {
+    background: white;
+    padding: 30px;
+    border-radius: var(--radius);
+    width: 450px;
+    text-align: center;
+    box-shadow: var(--shadow-main);
+}
+
+.perfil-foto {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid var(--blue-primary);
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.perfil-nombre {
+    font-size: 1.7rem;
+    color: var(--blue-dark);
+    margin-bottom: 10px;
+}
+
+.perfil-info {
+    font-size: 1.1rem;
+    color: var(--text);
+    margin: 6px 0;
+}
+
+/* Botón editar */
+.btn-editar-perfil {
+    margin-top: 20px;
+    background-color: var(--blue-primary);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-editar-perfil:hover {
+    background-color: var(--blue-dark);
+    transform: translateY(-2px);
+}
+
+/* MODAL DE EDICIÓN*/
+
+.modal-perfil {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal-perfil.hidden {
+    display: none;
+}
+
+.modal-perfil-content {
+    background: white;
+    width: 420px;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+.modal-perfil-content h2 {
+    margin-bottom: 20px;
+    color: var(--blue-dark);
+    text-align: center;
+}
+
+.modal-perfil-content label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+
+.modal-perfil-content input {
+    width: 100%;
+    padding: 10px;
+    border-radius: var(--radius);
+    border: 1px solid #ccc;
+    margin-top: 5px;
+}
+
+.modal-botones {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-guardar-modal {
+    background-color: var(--blue-primary);
+    color: white;
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+}
+
+.btn-cerrar-modal {
+    background-color: #e74c3c;
+    color: white;
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+}
+
+/* ======================================================
+   12-OFERTAS DEL ALUMNO
+====================================================== */
+
+/* Título */
+.titulo-ofertas {
+    text-align: center;
+    color: var(--blue-dark);
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+/* Botones superiores */
+.btns-ofertas-top {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.btn-oferta {
+    padding: 12px 25px;
+    border-radius: var(--radius);
+    background: var(--blue-light);
+    color: var(--blue-dark);
+    font-weight: 600;
+    border: 2px solid var(--blue-primary);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-oferta:hover {
+    background: var(--blue-primary);
+    color: white;
+}
+
+.btn-oferta.activo {
+    background: var(--blue-primary);
+    color: white;
+}
+
+/* Filtros */
+.filtros-ofertas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+    margin-bottom: 25px;
+    justify-content: center;
+}
+
+.filtro-item label {
+    font-weight: 600;
+    color: var(--text);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.filtro-item input,
+.filtro-item select {
+    padding: 10px;
+    width: 180px;
+    border-radius: var(--radius);
+    border: 1px solid #ccc;
+}
+
+.btn-filtrar {
+    padding: 12px 25px;
+    background: var(--blue-primary);
+    color: white;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-filtrar:hover {
+    background: var(--blue-dark);
+}
+
+/* Tabla de ofertas */
+.tabla-contenedor-ofertas {
+    background: white;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+.tabla-ofertas {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-ofertas thead {
+    background: var(--blue-primary);
+    color: white;
+}
+
+.tabla-ofertas th,
+.tabla-ofertas td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-ofertas tr:hover {
+    background: var(--blue-light);
+}
+
+/* Botón en cada oferta */
+.btn-postular {
+    padding: 8px 15px;
+    background: var(--blue-primary);
+    color: white;
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-postular:hover {
+    background: var(--blue-dark);
+}
+
+/* =======================================================
+   13-ESTILO ÁREA DE EMPRESA
+======================================================= */
+
+body.body-empresa {
+    background-color: var(--blue-light);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAV SUPERIOR  */
+
+.menu-empresa {
+    background-color: var(--blue-primary);
+    color: white;
+    padding: 12px 30px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    box-shadow: var(--shadow-main);
+}
+
+.menu-empresa .item-menu {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.menu-empresa .item-menu:hover {
+    color: #e8f0ff;
+}
+
+.menu-empresa .img-logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.menu-empresa .cerrar-sesion {
+    margin-left: auto;
+    background-color: var(--error);
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu-empresa .cerrar-sesion:hover {
+    background-color: #b02a37;
+}
+
+/* CONTENIDO*/
+
+.contenido-empresa {
+    padding: 40px 70px;
+}
+
+/* FOOTER*/
+
+.footer-empresa {
+    background-color: var(--blue-dark);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE SOLO CUANDO ES NECESARIO*/
+
+@media (max-width: 768px) {
+
+    .menu-empresa {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .contenido-empresa {
+        padding: 20px;
+    }
+}
+
+/* PANEL EMPRESA — Tarjetas y bienvenida */
+
+.panel-empresa-container {
+    background: white;
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+.panel-empresa-titulo {
+    text-align: center;
+    font-size: 2.2rem;
+    color: var(--blue-dark);
+    margin-bottom: 10px;
+}
+
+.panel-empresa-subtitulo {
+    text-align: center;
+    color: #444;
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+}
+
+/* Contenedor de tarjetas */
+.panel-empresa-opciones {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Tarjetas */
+.opcion-card {
+    background: var(--blue-light);
+    width: 260px;
+    padding: 25px;
+    border-radius: var(--radius);
+    text-align: center;
+    text-decoration: none;
+    color: var(--blue-dark);
+    box-shadow: var(--shadow-main);
+    transition: 0.25s ease-in-out;
+}
+
+.opcion-card:hover {
+    background: var(--blue-primary);
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* Iconos grandes */
+.icono-opcion {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.opcion-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.opcion-card p {
+    font-size: 0.95rem;
+}
+
+/* =======================================================
+   14- PERFIL EMPRESA
+======================================================= */
+
+.perfil-empresa-container {
+    background: white;
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+.perfil-empresa-titulo {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--blue-dark);
+    margin-bottom: 30px;
+}
+
+/* Card de perfil */
+.perfil-empresa-card {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background: var(--blue-light);
+    padding: 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+/* Logo */
+.perfil-logo img {
+    width: 130px;
+    height: 130px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    object-fit: cover;
+    background: white;
+}
+
+/* Datos del perfil */
+.perfil-datos p {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.perfil-datos strong {
+    color: var(--blue-dark);
+}
+
+/* Botón volver */
+.btn-volver {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 20px;
+    background: var(--blue-primary);
+    color: white;
+    border-radius: var(--radius);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-volver:hover {
+    background: var(--blue-dark);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .perfil-empresa-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* =======================================================
+   15- OFERTAS EMPRESA 
+======================================================= */
+
+.titulo-ofertas-empresa {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--blue-dark);
+    margin-bottom: 25px;
+}
+
+.btn-nueva-oferta {
+    display: inline-block;
+    background: var(--blue-primary);
+    color: white;
+    padding: 12px 22px;
+    margin-bottom: 25px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.btn-nueva-oferta:hover {
+    background: var(--blue-dark);
+}
+
+/* CONTENEDOR */
+.tabla-contenedor-empresa {
+    background: white;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+}
+
+/* TABLA */
+.tabla-empresa {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-empresa th {
+    background: var(--blue-primary);
+    color: white;
+    padding: 12px;
+    border-bottom: 2px solid var(--blue-dark);
+}
+
+.tabla-empresa td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-empresa tr:hover {
+    background: var(--blue-light);
+}
+
+/* ESTADO DE OFERTA */
+.estado-activa {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.estado-inactiva {
+    color: #b52c2c;
+    font-weight: bold;
+}
+
+.sin-ciclos {
+    color: #666;
+    font-style: italic;
+}
+
+.sin-ofertas {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+/* ACCIONES */
+.acciones-oferta {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-accion {
+    padding: 6px 12px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* Colores */
+.btn-accion.editar {
+    background: #f1c40f;
+    color: #7d6608;
+}
+
+.btn-accion.editar:hover {
+    background: #d4ac0d;
+}
+
+.btn-accion.eliminar {
+    background: #e74c3c;
+    color: white;
+}
+
+.btn-accion.eliminar:hover {
+    background: #c0392b;
+}
+
+.btn-accion.ver {
+    background: var(--blue-primary);
+    color: white;
+}
+
+.btn-accion.ver:hover {
+    background: var(--blue-dark);
+}
+
+/* =======================================================
+   16-EDITAR OFERTA 
+======================================================= */
+
+.editar-oferta-container {
+    background: white;
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.editar-oferta-titulo {
+    text-align: center;
+    color: var(--blue-dark);
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.form-editar-oferta {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-editar-oferta label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.form-editar-oferta input[type="date"],
+.form-editar-oferta textarea,
+.select-ciclos {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+    width: 100%;
+    font-size: 1rem;
+}
+
+/* SELECT MULTIPLE */
+.select-ciclos {
+    height: 150px;
+    background: var(--blue-light);
+}
+
+.nota-ciclos {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Botón guardar */
+.btn-guardar-oferta {
+    background: var(--blue-primary);
+    color: white;
+    padding: 12px 20px;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.btn-guardar-oferta:hover {
+    background: var(--blue-dark);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .editar-oferta-container {
+        padding: 20px;
+    }
+}
+
+/* =======================================================
+   17-NUEVA OFERTA 
+======================================================= */
+
+.nueva-oferta-container {
+    background: white;
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.nueva-oferta-titulo {
+    text-align: center;
+    color: var(--blue-dark);
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.form-nueva-oferta {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-nueva-oferta label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.form-nueva-oferta input[type="date"],
+.form-nueva-oferta textarea,
+.select-ciclos {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+    width: 100%;
+    font-size: 1rem;
+}
+
+/* SELECT MULTIPLE */
+.select-ciclos {
+    height: 150px;
+    background: var(--blue-light);
+    border: 1px solid #bbb;
+}
+
+.nota-ciclos {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Botón guardar */
+.btn-guardar-oferta {
+    background: var(--blue-primary);
+    color: white;
+    padding: 12px 20px;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-guardar-oferta:hover {
+    background: var(--blue-dark);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nueva-oferta-container {
+        padding: 20px;
+    }
+}
+
+/* ===========================================
+  18-VER INTERESADOS
+=========================================== */
+
+.interesados-container {
+    background: white;
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-main);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.interesados-titulo {
+    text-align: center;
+    color: var(--blue-dark);
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.tabla-interesados {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.tabla-interesados thead {
+    background-color: var(--blue-primary);
+    color: white;
+}
+
+.tabla-interesados th,
+.tabla-interesados td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-interesados tr:hover {
+    background-color: var(--blue-light);
+}
+
+.foto-interesado {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 2px solid var(--blue-primary);
+}
+
+.btn-cv {
+    background-color: var(--blue-primary);
+    color: white;
+    padding: 6px 12px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-cv:hover {
+    background-color: var(--blue-dark);
+}
+
+.cv-none {
+    color: gray;
+    font-style: italic;
+}
+
+.interesados-vacio {
+    text-align: center;
+    color: #777;
+    font-size: 1.1rem;
+}
+
+.volver-ofertas {
+    text-decoration: none;
+    color: var(--blue-primary);
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.volver-ofertas:hover {
+    color: var(--blue-dark);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .interesados-container {
+        padding: 20px;
+    }
+
+    .tabla-interesados th,
+    .tabla-interesados td {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+}
+
+

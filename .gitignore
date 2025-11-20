@@ -1,0 +1,26 @@
+# Ignorar carpetas de MySQL
+mysql/
+mysql/data/
+mysql/logs/
+mysql/conf.d/
+
+# Ignorar contenedores y volúmenes
+docker-compose.override.yml
+*.pid
+*.sock
+
+# Ignorar vendor si subes composer.lock
+vendor/
+
+# Cache, sesiones, logs
+*.log
+*.cache
+*.tmp
+
+# Archivos del IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
